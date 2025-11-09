@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Resume - First Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Particle Background */
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #1f1c2c, #928dab);
+    z-index: -1;
+}
+
+/* Center Content */
+.container {
+    position: relative;
+    z-index: 1;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile {
+    text-align: center;
+    color: white;
+    animation: fadeInUp 1.5s ease-out forwards;
+    opacity: 0;
+}
+
+/* Smooth Fade & Slide In */
+@keyframes fadeInUp {
+    0% { transform: translateY(30px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Profile Photo */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    margin-bottom: 15px;
+    animation: photoPop 1.5s ease forwards;
+}
+
+@keyframes photoPop {
+    0% { transform: scale(0.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+/* Name Styling */
+.name span {
+    color: #FFD700;
+    font-weight: bold;
+}
+
+/* Title */
+.title {
+    font-size: 20px;
+    color: #ddd;
+    margin-bottom: 20px;
+    animation: fadeIn 2s ease forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+/* Career Objective */
+.career-objective {
+    font-size: 14px;
+    color: #eee;
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    line-height: 1.6;
+    background: rgba(255,255,255,0.08);
+    padding: 15px;
+    border-radius: 8px;
+    text-align: justify;
+    box-shadow: 0 0 10px rgba(255,255,255,0.1);
+    animation: fadeIn 2.2s ease forwards;
+}
+
+/* Professional Button */
+.next-btn {
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    border-radius: 25px;
+    background: #FFD700;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.next-btn:hover {
+    background: white;
+    color: #1f1c2c;
+}
+</style>
+
+<!-- Particle Background -->
+<div id="particles-js"></div>
+
+<!-- Centered Content -->
+<div class="container">
+    <div class="profile">
+        <img src="image/myphoto.jpg" alt="My Photo" class="profile-pic">
+        <h1 class="name">Hi, I'm <span>SUJITH KUMAR</span></h1>
+        <h2 class="title">An Aspiring Engineer, Technical Hoarder</h2>
+
+        <!-- Career Objective -->
+        <p class="career-objective">
+            A passionate and self-motivated fresher with hands-on experience in innovative projects blending AI, web development, and cybersecurity. Skilled in building real-time applications, AI health assistants, and smart security systems. Completed a web development internship and certified in cybersecurity by NASSCOM. Eager to apply technical knowledge and creativity to real-world challenges in a dynamic environment.
+        </p>
+
+        <!-- Next Page Button -->
+        <button class="next-btn" onclick="goNext()">About My Journey➡</button>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+function goNext() {
+    window.location.href = "oage2.html"; // Change this to your next page
+}
+
+// Particle.js Config
+particlesJS("particles-js", {
+    "particles": {
+        "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#ffffff" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.5 },
+        "size": { "value": 3, "random": true },
+        "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.4, "width": 1 },
+        "move": { "enable": true, "speed": 3 }
+    },
+    "interactivity": {
+        "events": {
+            "onhover": { "enable": true, "mode": "grab" },
+            "onclick": { "enable": true, "mode": "push" }
+        },
+        "modes": {
+            "grab": { "distance": 200, "line_linked": { "opacity": 0.8 } }
+        }
+    },
+    "retina_detect": true
+});
+</script>
+</body>
+</html>

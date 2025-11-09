@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Resume - Page 2</title>
+<style>
+ @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+   
+ body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+  background-size: 400% 400%;
+  animation: bgMove 15s ease infinite;
+  color: white;
+  min-height: 100vh;
+  overflow-x: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px; /* Optional for spacing on smaller screens */
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  padding: 40px;
+  animation: fadeSlideIn 1.5s ease;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+}
+
+    .page-title {
+      font-size: 36px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      text-align: center;
+      animation: fadeInText 2s ease;
+    }
+
+    @keyframes fadeInText {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    section {
+      margin-bottom: 20px;
+      border-left: 4px solid #FFD700;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      animation: fadeInSection 1.2s ease forwards;
+      opacity: 0;
+    }
+
+    section:nth-child(even) {
+      animation-delay: 0.4s;
+    }
+
+    section:nth-child(odd) {
+      animation-delay: 0.8s;
+    }
+
+    @keyframes fadeInSection {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+/* Header Button Style */
+section h2 {
+    margin: 0;
+    font-size: 24px;
+    padding: 15px;
+    background: linear-gradient(90deg, #FFD700, #ff8c00);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+section h2:hover {
+    text-shadow: 0 0 8px #FFD700;
+}
+
+/* Collapsible Content */
+.content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 15px;
+    transition: max-height 0.5s ease, padding 0.3s ease;
+}
+
+.content.open {
+    max-height: 600px; /* Enough height for details */
+    padding: 15px;
+}
+
+/* List Style */
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+li {
+    padding: 5px 0;
+    color: white;
+}
+
+/* Back Button */
+.back-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    font-size: 16px;
+    border-radius: 25px;
+    background: #FFD700;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(255,215,0,0.5);
+}
+
+.back-btn:hover {
+    background: white;
+    color: #1f1c2c;
+    box-shadow: 0 0 20px rgba(255,215,0,0.8);
+}
+
+.certificate-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.certificate-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.certificate-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 16px;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    color: white;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.certificate-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(110, 142, 251, 0.6);
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1 class="page-title">My Credentials</h1>
+
+    <section>
+        <h2>📚 Education</h2>
+        <div class="content">
+            <ul>
+                <li><strong>B.Tech in Information Technology</strong> – Panimalar College</li>
+                <li>CGPA: <strong>7.840</strong> | Duration: <strong>2022 – 2026</strong></li>
+                <hr>
+                <li><strong>HSC (12th)</strong> – Sri Ram Matric Hr School</li>
+                <li>Percentage: <strong>76.8%</strong> | Year: <strong>2022</strong></li>
+                <hr>
+                <li><strong>SSLC (10th)</strong> – Sri Ram Matric Hr School</li>
+                <li>Percentage: <strong>87.8%</strong> | Year: <strong>2020</strong></li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>💻 Technical Skills</h2>
+        <div class="content">
+            <ul>
+                <li> LANGUAGES :Java </li>
+                <li>Web Technology : HTML,CSS ,JavaScript (React)</li>
+                <li> Database : MySQL</li>
+                <li>Tools :Git,VS Code</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+    <h2>📂 Projects</h2>
+    <div class="content">
+        <ul>
+            <li><strong>ASBS (Advanced Security Breaking System)</strong> (2024 - Ongoing)<br>
+            Built an innovative security analysis project selected in Round 2 of KPIT Sparkle; currently
+            under implementation for detecting and analyzing security vulnerabilities in smart systems</li>
+            
+            <li><strong>Real-Time Hand Sign to Voice Converter</strong> (2024)<br>
+            Developed a mini project that captures hand sign gestures via camera input and
+            translates them into text and voice using Google Text-to-Speech API, enhancing
+            accessibility for the speech-impaired</li>
+            
+            <li><strong>MidBuddy AI – Medical Assistant</strong> (2023)<br>
+            Designed an AI-based health assistant that recommends daily health routines,
+            suggests medication usage, and educates users on proper intake based on input
+            symptoms</li>
+        </ul>
+    </div>
+</section>
+ <section>
+    <h2>🎓 Internship</h2>
+    <div class="content">
+        <ul>
+            <li><strong>Startup Company:</strong>Infromatanics<br>
+                <strong>Role:</strong> Web Development Intern<br>
+                <strong>Duration:</strong>2023<br>
+                <a href="certificates/intern.jpg" target="_blank" class="certificate-btn">📄 View Certificate</a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<section>
+  <h2>📜 Certificates</h2>
+  <div class="content">
+    <ul>
+      <li>
+       <strong>CYBERSECURITY FUNDAMENTALS NASSCOM </strong><br>CERTIFICATE CODE:FSP/2023/12/1015459<br>
+        <a href="certificates/nasscom2.pdf" target="_blank" class="certificate-btn">📄 View Certificate</a>
+      </li>
+       <li>
+        <strong>UIPATH AUTOMINATION DEVELOPER ASSOCIATE TRAINING</strong><br>CERTIFICATE CODE: FSP/2025/7/10238264</br>
+        <a href="certificates/nasscom 1.pdf" target="_blank" class="certificate-btn">📄 View Certificate</a>
+      </li>
+      <li>
+       <strong>INFOSYS JAVA DEVELOPMENT </strong><br>CERTIFICATE COMPLETED: 12/AUG/2025<br>
+        <a href="certificates/infosys java.pdf" target="_blank" class="certificate-btn">📄 View Certificate</a>
+      </li>
+      <li>
+       <strong>ORACLE Cloud Infrastructure</strong><br>CERTIFICATE COMPLETED:15/AUG/2025<br>
+        <a href="certificates/oracle1.pdf" target="_blank" class="certificate-btn">📄 View Certificate</a>
+      </li>
+      <li>
+       <strong>ORACLE Cloud Infrastructure </strong><br>CERTIFICATE COMPLETED: 24/JULY/2024<br>
+        <a href="certificates/oracle2.pdf" target="_blank" class="certificate-btn">📄 View Certificate</a>
+      </li>
+      </ul>
+  </div>
+</section>
+
+
+    <button class="back-btn" onclick="goBack()">⬅ Back to First Page</button>
+</div>
+
+<script>
+function goBack() {
+    window.location.href = "index.html";
+}
+
+// Toggle: Allow only one section open at a time
+document.querySelectorAll("section h2").forEach(header => {
+    header.addEventListener("click", () => {
+        const content = header.nextElementSibling;
+
+        // Close all other open sections
+        document.querySelectorAll(".content").forEach(c => {
+            if (c !== content) {
+                c.classList.remove("open");
+            }
+        });
+
+        // Toggle current section
+        content.classList.toggle("open");
+    });
+});
+</script>
+
+</body>
+</html>
